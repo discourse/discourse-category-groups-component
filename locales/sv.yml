@@ -5,4 +5,30 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Kategorisida med anpassningsbara kategorigrupper"
+    settings:
+      category_groups:
+        description: "Definiera varje kategorigrupp med ett namn och de kategorier den innehåller (i visningsordning). Använd fältet Översättningar för att ange gruppnamnet på olika språk (t.ex. språkkoden ’sv’)."
+        schema:
+          properties:
+            visibility:
+              description: "Endast medlemmar i de här användargrupperna ser kategorigruppen på kategorisidan. Lämna tomt om alla ska se den. Inställningen styr bara om kategorigruppen visas här – den ändrar inte kategoriernas behörigheter, och kategorierna är fortfarande synliga överallt annars."
+      extra_links:
+        description: 'Extra länkar som kan infogas i kategorilistan. Använd fältet ”show before” för att placera en länk före en kategori eller ”show in group” för att lägga den sist i en grupp.'
+        schema:
+          properties:
+            id:
+              description: "Valfri unik identifierare för länken (t.ex. my-link)."
+            color:
+              description: "Använd hexadecimalt format, t.ex. #00ff00"
+            show_before:
+              description: "Den extra länken visas före den här kategorin."
+            show_in_group:
+              description: "Den extra länken visas sist i den kategorigrupp som har det här namnet (använd gruppens ursprungliga, oöversatta namn). En kategorigrupp kan innehålla enbart länkar. Om ingen grupp matchar visas länken i avsnittet Övriga."
+      show_on_mobile: "Visa de fällbara kategorigrupperna även på mobila enheter"
+      show_ungrouped: "Visa en grupp med kategorier som inte tillhör någon annan grupp"
+      hide_muted_subcategories: "En kategori som användaren inte har tystat visas inte i avsnittet Tystat bara för att den har en tystad underkategori"
+      fancy_styling: "Aktivera extra formatering"
+  ungrouped_categories_title: "Övriga"
   muted_categories_title: "Tystat"
